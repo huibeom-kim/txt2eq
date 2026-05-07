@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "txt2eq"
+version = "0.1.0"
+description = "Convert characters in images to parametric (Fourier-series) equations."
+requires-python = ">=3.9"
+dependencies = [
+    "numpy>=1.24",
+    "opencv-python>=4.8",
+    "matplotlib>=3.7",
+    "Pillow>=10.0",
+]
+
+[project.scripts]
+txt2eq = "txt2eq.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["txt2eq*"]
